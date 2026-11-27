@@ -38,6 +38,7 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = pathlib.Path(__file__).resolve().parent
 HUB = ROOT / "kelowna-landscaping.html"
+SEO_LINKS = ('<!-- apex:seo-links:start --><div style="margin-top:12px;font-size:13px;line-height:1.9"><a href="kelowna-landscaping.html">Landscaping in Kelowna</a> &middot; <a href="lp-hardscaping.html">Retaining walls &amp; hardscaping</a> &middot; <a href="lp-backyard-build.html">Backyard builds</a> &middot; <a href="lp-new-builds.html">New build landscaping</a> &middot; <a href="lp-renovations.html">Yard renovations</a> &middot; <a href="lp-softscaping.html">Softscaping</a> &middot; <a href="lp-turf.html">Artificial turf</a> &middot; <a href="lp-irrigation.html">Irrigation</a> &middot; <a href="lp-lighting.html">Landscape lighting</a> &middot; <a href="lp-commercial.html">Commercial landscaping</a></div><!-- apex:seo-links:end -->')
 CANONICAL = "https://go.kdtlandscape.ca"
 BUSINESS_ID = f"{CANONICAL}/#business"
 PHONE_TEXT, PHONE_HREF = "(250) 258-7125", "+12502587125"
@@ -93,6 +94,11 @@ def chrome():
     top = re.sub(r"<!-- =+ HERO =+ -->\s*$", "", top.rstrip()) + "\n"
     foot = re.search(r"<footer>.*?</footer>", src, re.S).group(0)
     foot = re.sub(r"\s*<!--\s*apex:blog:start.*?apex:blog:end\s*-->", "", foot, flags=re.S)
+    # Internal links live on blog pages ONLY. The hub and the lp-*.html pages carry the
+    # lead form, and the LP spec forbids footer links out of a form page (Codex B1/B2,
+    # 2026-11-27). So the links are added here, never to the hub footer.
+    foot = re.sub(r"\s*<!-- apex:seo-links:start -->.*?<!-- apex:seo-links:end -->", "", foot, flags=re.S)
+    foot = foot.replace("</footer>", "  " + SEO_LINKS + "\n</footer>", 1)
     graph = json.loads(re.search(r"apex:geo:start -->\s*<script[^>]*>(.*?)</script>",
                                  src, re.S).group(1))["@graph"]
     biz = next(n for n in graph if n.get("@id") == BUSINESS_ID)
