@@ -82,5 +82,89 @@
       "title": "Your solar path lights died again, didn't they?",
       "excerpt": "Box store path lights quit by the second summer. Hardwired low voltage lighting goes in with the landscape, so it looks like it grew there."
     }
+  },
+  {
+    "slug": "blog-new-build-landscaping-kelowna",
+    "title": "New Build Landscaping in Kelowna: What to Do First | KDT Landscaping",
+    "desc": "Moved into a new build with a dirt yard? The order that works in Kelowna: grade and drainage, walls, patios, irrigation lines, then sod and planting.",
+    "date": "2026-12-07",
+    "card": {
+      "img": "assets/heroLandscape_87eacbed.jpeg",
+      "w": 1000,
+      "h": 999,
+      "alt": "Paving stone patio and seating area beside a backyard putting green and block walls, built by KDT Landscaping",
+      "title": "Your new build is finished. So why is the yard still dirt?",
+      "excerpt": "A bare lot is the best starting point you will ever have. Here is the order that keeps you from paying for the same work twice."
+    }
+  },
+  {
+    "slug": "blog-landscape-design-kelowna",
+    "title": "Landscape Design in Kelowna: How the Design Step Works | KDT Landscaping",
+    "desc": "Landscape design is deciding what goes where before anyone digs. How the walk, the plan and the written quote work with KDT in Kelowna.",
+    "date": "2026-12-14",
+    "card": {
+      "img": "assets/lakefrontBocce_88fa40f3.jpeg",
+      "w": 1000,
+      "h": 667,
+      "alt": "Lakefront backyard with a bocce court, putting green and paving stone patio, built by KDT Landscaping",
+      "title": "What actually happens in the design step of a Kelowna landscape?",
+      "excerpt": "The drawing is the small part. Design is where you decide what goes where, and it is the cheapest place to change your mind."
+    }
+  },
+  {
+    "slug": "blog-hardscape-vs-softscape-kelowna",
+    "title": "Hardscape vs Softscape in Kelowna: What Goes First | KDT Landscaping",
+    "desc": "Hardscape is the walls, patios and stone. Softscape is the soil, lawn and plants. What each does in a Kelowna yard and which one goes in first.",
+    "date": "2026-12-21",
+    "card": {
+      "img": "assets/retainingWallLakefront_m3811.jpeg",
+      "w": 1000,
+      "h": 750,
+      "alt": "Charcoal block retaining wall with wide steps above a lake, built by KDT Landscaping",
+      "title": "Hardscape or softscape: which one does your Kelowna yard need first?",
+      "excerpt": "Hardscape is everything built. Softscape is everything that grows. A yard needs both, and the order matters."
+    }
+  },
+  {
+    "slug": "blog-commercial-strata-landscaping-kelowna",
+    "title": "Commercial and Strata Landscaping in Kelowna | KDT Landscaping",
+    "desc": "Strata councils and property managers in Kelowna: what to expect from a landscape contractor for walkways, walls, drainage, irrigation and sod.",
+    "date": "2026-12-28",
+    "card": {
+      "img": "assets/commercialWalkway_4b85ed18_CROPPED.jpeg",
+      "w": 1000,
+      "h": 1331,
+      "alt": "Curved concrete walkway through mulched planting beds beside a commercial building, by KDT Landscaping",
+      "title": "Who do you call when your strata or commercial grounds need real work?",
+      "excerpt": "Lifted walkways, leaning walls and lawns that flood are building jobs. Here is what a council or a manager should expect."
+    }
+  },
+  {
+    "slug": "blog-irrigation-system-kelowna",
+    "title": "Irrigation Systems in Kelowna: What a Good One Does | KDT Landscaping",
+    "desc": "Dry patches, soggy corners and water on the driveway often trace back to layout, pressure or a leak. What good irrigation looks like in a Kelowna yard.",
+    "date": "2027-01-04",
+    "card": {
+      "img": "assets/irrigation_05ac4256_CROPPED.jpeg",
+      "w": 1000,
+      "h": 827,
+      "alt": "River rock planting bed with young trees and yucca beside a concrete driveway, by KDT Landscaping",
+      "title": "Is your irrigation watering the lawn or the sidewalk?",
+      "excerpt": "Good irrigation puts the right amount of water in the right spot and nowhere else. Here is what that takes in a Kelowna summer."
+    }
+  },
+  {
+    "slug": "blog-sod-installation-kelowna",
+    "title": "Sod Installation in Kelowna: How to Get It Right | KDT Landscaping",
+    "desc": "New sod lives or dies on what is under it and how it is watered in the first weeks. How sod installation is done right in a Kelowna yard.",
+    "date": "2027-01-11",
+    "card": {
+      "img": "assets/okanaganYard_a3745745.jpeg",
+      "w": 1000,
+      "h": 750,
+      "alt": "Green lawn edged with planting beds and a paving stone patio in a fenced Okanagan backyard, by KDT Landscaping",
+      "title": "Why does new sod take off in one Kelowna yard and die in the next?",
+      "excerpt": "The difference is almost never the sod. It is the ground it was laid on and what happened in the first few weeks."
+    }
   }
 ]
