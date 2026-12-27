@@ -188,8 +188,8 @@ window.KDT_TRACK = {
 <link rel="preload" href="assets/fonts/sourcesans3-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="preload" as="image" href="assets/heroLandscape_87eacbed-m.webp" media="(max-width:900px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/heroLandscape_87eacbed.webp" media="(min-width:901px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/heroLandscape_87eacbed-m.webp" media="(max-width:500px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/heroLandscape_87eacbed.webp" media="(min-width:501px)" fetchpriority="high">
 <style>
 @font-face{font-family:"Oswald";font-style:normal;font-weight:200 700;font-display:swap;src:url(assets/fonts/oswald-latin-var.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:"Oswald Fallback";src:local("Arial"),local("ArialMT"),local("Helvetica"),local("Liberation Sans"),local("Roboto");size-adjust:68.22%;ascent-override:174.87%;descent-override:42.36%;line-gap-override:0.00%}
@@ -314,7 +314,7 @@ details p{color:var(--muted);margin:12px 0 0}
 footer{padding:30px 0 44px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line);background:var(--bg)}
 
 @media(max-width:900px){
-  .hero{padding:26px 0 40px;background-image:linear-gradient(rgba(10,14,17,.80),rgba(10,14,17,.66)),url('assets/heroLandscape_87eacbed-m.webp')}
+  .hero{padding:26px 0 40px}
   /* ⛔ LOCKED SPEC: form ABOVE the fold. On mobile the hero copy pushed it under,
      so the left column dissolves and the form is ordered directly after the H1.
      Sub-copy and trust chips drop below it. Do not reorder back. */
@@ -335,6 +335,8 @@ footer{padding:30px 0 44px;color:var(--muted);font-size:14px;text-align:center;b
   .cols,.steps,.gallery{grid-template-columns:1fr}
   .gallery img{height:210px}
 }
+/* phones only: the small portrait copy of the hero photo. Wider screens keep the full one, it goes soft when stretched. */
+@media(max-width:500px){.hero{background-image:linear-gradient(rgba(10,14,17,.80),rgba(10,14,17,.66)),url('assets/heroLandscape_87eacbed-m.webp')}}
 </style>
 <!-- apex:geo:start -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["LocalBusiness","HomeAndConstructionBusiness"],"@id":"https://go.kdtlandscape.ca/#business","name":"KDT Landscaping LTD","url":"https://kdtlandscape.ca/","telephone":"+1-250-258-7125","image":"https://go.kdtlandscape.ca/assets/heroLandscape_87eacbed.jpeg","foundingDate":"1999","address":{"@type":"PostalAddress","addressLocality":"Kelowna","addressRegion":"BC","addressCountry":"CA"},"areaServed":[{"@type":"City","name":"Kelowna"},{"@type":"City","name":"West Kelowna"},{"@type":"City","name":"Lake Country"},{"@type":"City","name":"Peachland"},{"@type":"City","name":"Summerland"},{"@type":"City","name":"Penticton"}],"sameAs":["https://maps.google.com/maps?cid=12339973177873146885"]},{"@type":"Service","@id":"https://go.kdtlandscape.ca/kelowna-landscaping.html#service","name":"Landscape Construction","serviceType":"Landscape construction in Kelowna","provider":{"@id":"https://go.kdtlandscape.ca/#business"},"areaServed":{"@type":"City","name":"Kelowna"},"url":"https://go.kdtlandscape.ca/kelowna-landscaping.html"},{"@type":"FAQPage","@id":"https://go.kdtlandscape.ca/kelowna-landscaping.html#faq","mainEntity":[{"@type":"Question","name":"Do you charge to come and look?","acceptedAnswer":{"@type":"Answer","text":"No. Mike or Tyson walks the property with you, talks through what is possible on your grade, and you get a written quote. No pressure either way."}},{"@type":"Question","name":"Which parts of Kelowna do you work in?","acceptedAnswer":{"@type":"Answer","text":"All of Kelowna, plus West Kelowna, Lake Country, Peachland, Summerland and Penticton."}},{"@type":"Question","name":"When should I book for a summer build?","acceptedAnswer":{"@type":"Answer","text":"Design and quoting happen over the cooler months and the calendar fills from spring. The earlier you talk to us, the better the pick of the season."}},{"@type":"Question","name":"Who turns up on the day?","acceptedAnswer":{"@type":"Answer","text":"Mike, Tyson and the crew. The people quoting your job are the people building it."}}]}]}</script>
